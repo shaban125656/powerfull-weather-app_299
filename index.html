@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weather App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <header>
+        <div>
+          <h1>Weather Checker</h1>
+          <p class="lead">Enter your city name to check the temperature</p>
+        </div>
+      </header>
+
+      <div class="controls">
+        <input id="q" type="text" placeholder="e.g. London, Karachi, New York" autocomplete="off" />
+        <button id="go">Get Weather</button>
+      </div>
+
+      <div id="status" class="hint">You can also press Enter.</div>
+      <div id="out"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
